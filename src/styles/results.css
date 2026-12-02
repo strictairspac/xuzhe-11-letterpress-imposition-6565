@@ -27,3 +27,15 @@
 .scenario { display: grid; gap: 2px; text-align: left; padding: 9px 11px; border: 1px solid var(--line); color: var(--fg); background: var(--panel); }
 .scenario[aria-pressed=true] { background: var(--panel-strong); border-color: var(--accent); }
 .scenario small { font-size: 12px; }
+.conflict-panel { margin-bottom: 20px; border-left: 5px solid var(--warn); }
+.conflict-panel[data-blocked=false] { border-left-color: var(--good); }
+.conflict-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.conflict-head h2 { margin-bottom: 4px; }
+.option-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 11px; margin: 12px 0; }
+.option-card { text-align: left; display: grid; gap: 5px; padding: 13px 15px; background: var(--bg); border: 1px solid var(--line); color: var(--fg); }
+.option-card[aria-pressed=true] { border-color: var(--good); background: var(--panel-strong); }
+.option-card small { color: var(--muted); }
+.option-card .option-picked { color: var(--good); font-weight: 600; }
+.credential-file { padding: 9px 10px; }
+.mono { font-family: var(--code); font-size: 13px; }
+td.warn, .feedback-ok { color: var(--good); }
